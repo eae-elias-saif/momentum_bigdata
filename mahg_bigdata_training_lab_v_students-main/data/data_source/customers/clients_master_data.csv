@@ -1,0 +1,201 @@
+client_id,name,surname,country,gender,age,email,marital_status,has_children,economic_social_status,income_eur_year,preferred_food
+cli_001_99,Andrés,Delgado,Spain,Male,62,andres.delgado001@gmail.com,Single,False,Middle,67179,Home cook
+cli_002_99,Carlos,Martín,Italy,Male,71,carlos.martin002@gmail.com,Married,False,Middle,62299,Fast food
+cli_003_99,Isabel,Romero,Portugal,Female,42,isabel.romero003@outlook.com,Divorced,False,Middle,46918,Fast food
+cli_004_99,Carolina,Domínguez,Spain,Female,30,carolina.dominguez004@example.com,Married,True,Middle,44297,Fast food
+cli_005_99,Juan,Alonso,Spain,Male,56,juan.alonso005@gmail.com,Divorced,False,Middle,58286,Home cook
+cli_006_99,Hugo,Pérez,USA,Male,22,hugo.perez006@gmail.com,Widowed,True,Middle,104719,Street food
+cli_007_99,Sara,López,Spain,Female,50,sara.lopez007@example.com,Divorced,False,Low,16622,Fast food
+cli_008_99,Sara,Reyes,Mexico,Female,46,sara.reyes008@example.com,Single,True,Middle,59082,Anything
+cli_009_99,María,Castro,Peru,Female,45,maria.castro009@example.com,Married,False,High,166812,Street food
+cli_010_99,Laura,Martín,Argentina,Female,21,laura.martin010@gmail.com,Married,True,Middle,92131,Fast food
+cli_011_99,Natalia,Herrera,Spain,Female,37,natalia.herrera011@gmail.com,Single,False,Low,11899,Anything
+cli_012_99,Ricardo,Álvarez,USA,Male,73,ricardo.alvarez012@gmail.com,Married,False,Middle,67397,Home cook
+cli_013_99,Andrés,Vázquez,Spain,Male,39,andres.vazquez013@gmail.com,Divorced,True,Low,25049,Fast food
+cli_014_99,María,Romero,Spain,Female,46,maria.romero014@example.com,Married,True,Low,15709,Home cook
+cli_015_99,Andrés,Fernández,Mexico,Male,47,andres.fernandez015@outlook.com,Married,False,Low,12865,Home cook
+cli_016_99,Fernando,Alonso,Argentina,Male,30,fernando.alonso016@mail.com,Single,False,Low,18646,Street food
+cli_017_99,Marta,Fernández,Italy,Female,36,marta.fernandez017@gmail.com,Single,False,Middle,27512,Anything
+cli_018_99,Isabel,Serrano,Spain,Female,66,isabel.serrano018@outlook.com,Married,True,High,101770,Fast food
+cli_019_99,Ana,Rubio,Spain,Female,54,ana.rubio019@gmail.com,Widowed,True,Low,24942,Home cook
+cli_020_99,José,Castro,Portugal,Male,37,jose.castro020@example.com,Married,False,Middle,45156,Home cook
+cli_021_99,Andrés,Fernández,Spain,Male,28,andres.fernandez021@example.com,Single,False,Middle,46975,Home cook
+cli_022_99,Daniela,Navarro,Spain,Female,76,daniela.navarro022@outlook.com,Single,False,Middle,29834,Street food
+cli_023_99,Sergio,Castro,Italy,Male,44,sergio.castro023@gmail.com,Married,True,Low,14293,Home cook
+cli_024_99,Sara,Sánchez,Colombia,Female,79,sara.sanchez024@mail.com,Single,False,Middle,37532,Fast food
+cli_025_99,Marta,Rubio,Colombia,Female,23,marta.rubio025@gmail.com,Married,True,Low,24112,Home cook
+cli_026_99,Andrés,Gil,Spain,Male,32,andres.gil026@gmail.com,Married,True,Middle,38785,Street food
+cli_027_99,Sofía,Molina,Argentina,Female,40,sofia.molina027@outlook.com,Married,True,Low,18132,Fast food
+cli_028_99,Sara,Álvarez,USA,Female,75,sara.alvarez028@example.com,Single,True,Middle,47189,Anything
+cli_029_99,Jorge,Navarro,Peru,Male,31,jorge.navarro029@outlook.com,Married,True,Low,20249,Fast food
+cli_030_99,Andrea,Rubio,Colombia,Female,40,andrea.rubio030@example.com,Married,True,Middle,43179,Home cook
+cli_031_99,Sara,Castro,Colombia,Female,46,sara.castro031@example.com,Single,False,Low,14478,Anything
+cli_032_99,Ricardo,Medina,Mexico,Male,49,ricardo.medina032@outlook.com,Single,False,Middle,86677,Anything
+cli_033_99,Daniela,Cruz,Italy,Female,36,daniela.cruz033@outlook.com,Married,True,Middle,38971,Street food
+cli_034_99,Luis,Martín,Spain,Male,25,luis.martin034@gmail.com,Married,True,Middle,36399,Anything
+cli_035_99,Natalia,Alonso,Spain,Female,24,natalia.alonso035@gmail.com,Single,False,Low,9000,Home cook
+cli_036_99,Antonio,Delgado,Spain,Male,41,antonio.delgado036@example.com,Married,False,Low,24070,Anything
+cli_037_99,Camila,Molina,Colombia,Female,58,camila.molina037@example.com,Married,True,High,290079,Fast food
+cli_038_99,Andrea,Vega,Argentina,Female,47,andrea.vega038@example.com,Divorced,True,Middle,29070,Street food
+cli_039_99,Luis,Rodríguez,Mexico,Male,27,luis.rodriguez039@gmail.com,Married,True,Low,21458,Home cook
+cli_040_99,Pablo,Medina,Spain,Male,30,pablo.medina040@example.com,Married,True,High,116433,Street food
+cli_041_99,Miguel,López,Portugal,Male,20,miguel.lopez041@example.com,Married,False,Middle,46849,Home cook
+cli_042_99,Sergio,Rubio,Spain,Male,29,sergio.rubio042@gmail.com,Married,True,Low,19328,Home cook
+cli_043_99,Javier,Silva,Spain,Male,27,javier.silva043@example.com,Single,False,Middle,79949,Home cook
+cli_044_99,Miguel,Rubio,Spain,Male,51,miguel.rubio044@outlook.com,Married,False,Low,33325,Street food
+cli_045_99,Elena,Reyes,Spain,Female,37,elena.reyes045@gmail.com,Married,False,Middle,79084,Home cook
+cli_046_99,Sofía,Ramírez,Colombia,Female,38,sofia.ramirez046@gmail.com,Married,True,Low,20177,Anything
+cli_047_99,Valentina,Alonso,Chile,Female,78,valentina.alonso047@example.com,Married,True,Middle,47863,Anything
+cli_048_99,Juan,Díaz,Spain,Male,28,juan.diaz048@gmail.com,Single,False,High,198438,Street food
+cli_049_99,Carolina,Rodríguez,Spain,Female,75,carolina.rodriguez049@outlook.com,Married,True,Middle,37725,Street food
+cli_050_99,Camila,Ruiz,Mexico,Female,46,camila.ruiz050@outlook.com,Single,False,Middle,32785,Anything
+cli_051_99,Luis,Martínez,Chile,Male,45,luis.martinez051@example.com,Married,True,Low,19598,Home cook
+cli_052_99,Ricardo,Alonso,Spain,Male,36,ricardo.alonso052@gmail.com,Married,False,Low,27078,Fast food
+cli_053_99,Javier,Serrano,USA,Male,53,javier.serrano053@gmail.com,Divorced,True,Middle,27025,Anything
+cli_054_99,Carolina,Torres,Spain,Female,44,carolina.torres054@mail.com,Single,False,Middle,43153,Home cook
+cli_055_99,Raúl,Serrano,Colombia,Male,38,raul.serrano055@gmail.com,Single,True,Low,15834,Street food
+cli_056_99,Andrea,Silva,Spain,Female,74,andrea.silva056@example.com,Married,True,High,82044,Anything
+cli_057_99,Jorge,Martín,Chile,Male,48,jorge.martin057@mail.com,Married,True,Middle,40114,Fast food
+cli_058_99,Pedro,Ramos,Spain,Male,49,pedro.ramos058@gmail.com,Married,True,Low,14770,Street food
+cli_059_99,Fernanda,Alonso,Spain,Female,52,fernanda.alonso059@gmail.com,Married,True,Middle,29233,Home cook
+cli_060_99,Diego,Jiménez,Peru,Male,31,diego.jimenez060@example.com,Single,True,Middle,50904,Street food
+cli_061_99,Raúl,Molina,Spain,Male,37,raul.molina061@gmail.com,Married,True,Low,16969,Street food
+cli_062_99,Ricardo,Álvarez,Spain,Male,67,ricardo.alvarez062@gmail.com,Married,False,Low,16153,Home cook
+cli_063_99,Fernanda,Martínez,Chile,Female,29,fernanda.martinez063@outlook.com,Divorced,False,High,112455,Home cook
+cli_064_99,Ana,Pérez,Spain,Female,29,ana.perez064@gmail.com,Divorced,True,High,97951,Home cook
+cli_065_99,Sergio,Rubio,Mexico,Male,50,sergio.rubio065@example.com,Single,False,Middle,56775,Anything
+cli_066_99,Manuel,Castro,Mexico,Male,37,manuel.castro066@mail.com,Single,True,Low,21677,Fast food
+cli_067_99,Sofía,Fernández,Spain,Female,54,sofia.fernandez067@gmail.com,Single,False,Middle,35039,Anything
+cli_068_99,Raúl,Torres,Italy,Male,24,raul.torres068@mail.com,Married,True,Low,9011,Home cook
+cli_069_99,Alberto,Silva,Colombia,Male,49,alberto.silva069@gmail.com,Single,False,Middle,71934,Home cook
+cli_070_99,Sara,Moreno,Colombia,Female,33,sara.moreno070@outlook.com,Divorced,False,Middle,29855,Anything
+cli_071_99,Luis,Herrera,Spain,Male,31,luis.herrera071@example.com,Married,False,Middle,64300,Home cook
+cli_072_99,Patricia,Silva,Mexico,Female,74,patricia.silva072@example.com,Single,False,Middle,34226,Street food
+cli_073_99,Camila,Álvarez,Portugal,Female,34,camila.alvarez073@mail.com,Married,True,Middle,53033,Street food
+cli_074_99,Daniela,Domínguez,Colombia,Female,42,daniela.dominguez074@mail.com,Single,False,Middle,82255,Street food
+cli_075_99,Javier,Díaz,Mexico,Male,39,javier.diaz075@mail.com,Single,False,High,98985,Street food
+cli_076_99,Carolina,Ruiz,Mexico,Female,45,carolina.ruiz076@gmail.com,Single,True,Middle,48969,Street food
+cli_077_99,Marta,Martín,Spain,Female,32,marta.martin077@example.com,Single,False,Low,28504,Home cook
+cli_078_99,Jorge,Rubio,Portugal,Male,41,jorge.rubio078@example.com,Married,False,Middle,37252,Home cook
+cli_079_99,Isabel,García,Colombia,Female,36,isabel.garcia079@outlook.com,Single,True,High,123587,Fast food
+cli_080_99,Hugo,Domínguez,Spain,Male,26,hugo.dominguez080@outlook.com,Divorced,True,Middle,39273,Anything
+cli_081_99,Marta,Hernández,Mexico,Female,32,marta.hernandez081@mail.com,Single,True,High,193412,Home cook
+cli_082_99,Daniel,López,Spain,Male,19,daniel.lopez082@gmail.com,Single,False,Low,19242,Home cook
+cli_083_99,Marta,Silva,Mexico,Female,42,marta.silva083@mail.com,Married,False,Low,22681,Anything
+cli_084_99,Raúl,Herrera,Chile,Male,25,raul.herrera084@example.com,Married,True,Low,24903,Home cook
+cli_085_99,Pedro,Suárez,USA,Male,58,pedro.suarez085@example.com,Married,False,Middle,33039,Home cook
+cli_086_99,Andrés,López,Colombia,Male,30,andres.lopez086@gmail.com,Married,True,Low,31458,Home cook
+cli_087_99,Carlos,Fernández,Spain,Male,29,carlos.fernandez087@gmail.com,Single,True,Middle,25000,Home cook
+cli_088_99,Carlos,Hernández,Colombia,Male,22,carlos.hernandez088@gmail.com,Divorced,False,Middle,53369,Home cook
+cli_089_99,Daniel,Rojas,Spain,Male,55,daniel.rojas089@example.com,Single,True,High,158824,Anything
+cli_090_99,Carolina,Ramos,Portugal,Female,34,carolina.ramos090@example.com,Single,True,Middle,49262,Home cook
+cli_091_99,Fernando,López,Argentina,Male,65,fernando.lopez091@mail.com,Single,True,Middle,52560,Anything
+cli_092_99,Ricardo,Álvarez,Peru,Male,78,ricardo.alvarez092@gmail.com,Married,True,High,92389,Fast food
+cli_093_99,Sergio,Silva,Colombia,Male,48,sergio.silva093@mail.com,Widowed,True,Low,10516,Fast food
+cli_094_99,Lucía,Gil,Spain,Female,33,lucia.gil094@example.com,Married,False,Middle,43479,Anything
+cli_095_99,Antonio,Ramos,Argentina,Male,87,antonio.ramos095@gmail.com,Divorced,False,Low,24904,Anything
+cli_096_99,Daniel,Herrera,Chile,Male,32,daniel.herrera096@outlook.com,Married,False,Middle,69432,Fast food
+cli_097_99,Sofía,Domínguez,Spain,Female,33,sofia.dominguez097@gmail.com,Divorced,False,High,160031,Anything
+cli_098_99,Sara,Fernández,Mexico,Female,44,sara.fernandez098@example.com,Single,True,High,149066,Street food
+cli_099_99,José,Muñoz,Spain,Male,36,jose.munoz099@outlook.com,Divorced,False,Low,21726,Home cook
+cli_100_99,María,Flores,Spain,Female,67,maria.flores100@example.com,Married,False,Middle,33117,Fast food
+cli_101_99,Valentina,Díaz,Peru,Female,28,valentina.diaz101@gmail.com,Single,True,Low,13086,Home cook
+cli_102_99,Carlos,Ortega,Spain,Male,39,carlos.ortega102@example.com,Married,False,Middle,110000,Home cook
+cli_103_99,Andrés,Molina,Spain,Male,35,andres.molina103@gmail.com,Married,True,Low,16012,Home cook
+cli_104_99,Juan,Serrano,Spain,Male,46,juan.serrano104@example.com,Single,False,Low,22491,Home cook
+cli_105_99,Daniel,Ortega,Spain,Male,34,daniel.ortega105@gmail.com,Married,False,Middle,43007,Home cook
+cli_106_99,Ricardo,Castro,Colombia,Male,45,ricardo.castro106@gmail.com,Married,True,Low,21722,Home cook
+cli_107_99,Carmen,Reyes,Chile,Female,34,carmen.reyes107@outlook.com,Divorced,False,Middle,68344,Street food
+cli_108_99,Luis,Pérez,USA,Male,45,luis.perez108@gmail.com,Married,True,Middle,31943,Anything
+cli_109_99,Carlos,Fernández,Spain,Male,72,carlos.fernandez109@gmail.com,Married,False,Middle,25000,Anything
+cli_110_99,Andrea,Díaz,Spain,Female,45,andrea.diaz110@gmail.com,Single,False,Middle,64970,Fast food
+cli_111_99,Alberto,Alonso,USA,Male,51,alberto.alonso111@example.com,Married,True,Low,25952,Home cook
+cli_112_99,Alberto,Torres,Portugal,Male,78,alberto.torres112@gmail.com,Widowed,True,Low,18457,Anything
+cli_113_99,Fernando,Flores,Mexico,Male,46,fernando.flores113@gmail.com,Single,True,Middle,54856,Street food
+cli_114_99,Pablo,García,USA,Male,22,pablo.garcia114@example.com,Married,False,Low,12071,Street food
+cli_115_99,Claudia,Serrano,Spain,Female,37,claudia.serrano115@gmail.com,Single,True,High,122212,Fast food
+cli_116_99,Alberto,Cruz,France,Male,65,alberto.cruz116@gmail.com,Divorced,False,Middle,27524,Street food
+cli_117_99,Ricardo,Ruiz,Colombia,Male,58,ricardo.ruiz117@example.com,Married,False,Low,12997,Home cook
+cli_118_99,Laura,Delgado,Spain,Female,19,laura.delgado118@example.com,Single,False,Middle,36718,Anything
+cli_119_99,Pablo,Alonso,Italy,Male,52,pablo.alonso119@example.com,Married,True,High,102110,Home cook
+cli_120_99,Daniel,Delgado,Spain,Male,40,daniel.delgado120@example.com,Married,True,Low,14261,Street food
+cli_121_99,Natalia,Torres,Mexico,Female,44,natalia.torres121@mail.com,Single,False,Low,24615,Home cook
+cli_122_99,Ana,Vázquez,Italy,Female,31,ana.vazquez122@example.com,Married,True,Low,12176,Home cook
+cli_123_99,Claudia,Rubio,Spain,Female,81,claudia.rubio123@gmail.com,Widowed,False,Low,22199,Home cook
+cli_124_99,Juan,Ramos,Spain,Male,68,juan.ramos124@gmail.com,Single,True,Middle,57022,Home cook
+cli_125_99,Paula,Navarro,Spain,Female,25,paula.navarro125@example.com,Married,True,Middle,34054,Home cook
+cli_126_99,Sergio,Gómez,USA,Male,44,sergio.gomez126@outlook.com,Married,False,High,121363,Fast food
+cli_127_99,Luis,Serrano,Colombia,Male,41,luis.serrano127@gmail.com,Married,False,High,80000,Street food
+cli_128_99,Alberto,García,Spain,Male,55,alberto.garcia128@gmail.com,Single,False,High,80000,Home cook
+cli_129_99,Marta,Herrera,Spain,Female,34,marta.herrera129@gmail.com,Married,True,Low,26273,Home cook
+cli_130_99,Marta,Muñoz,Spain,Female,44,marta.munoz130@gmail.com,Single,False,Middle,29070,Home cook
+cli_131_99,Antonio,Rojas,Spain,Male,71,antonio.rojas131@example.com,Single,True,Middle,38325,Home cook
+cli_132_99,Jorge,Castro,France,Male,57,jorge.castro132@outlook.com,Married,True,Middle,31856,Anything
+cli_133_99,Laura,Martínez,Spain,Female,41,laura.martinez133@mail.com,Single,True,Low,18227,Home cook
+cli_134_99,Daniel,Moreno,Chile,Male,47,daniel.moreno134@mail.com,Married,False,Middle,68597,Fast food
+cli_135_99,Marta,Moreno,USA,Female,57,marta.moreno135@gmail.com,Married,True,Middle,49767,Street food
+cli_136_99,Jorge,Romero,Spain,Male,34,jorge.romero136@gmail.com,Married,False,Low,10942,Home cook
+cli_137_99,Claudia,Torres,Spain,Female,26,claudia.torres137@outlook.com,Single,False,Low,22943,Home cook
+cli_138_99,Ricardo,Moreno,Mexico,Male,63,ricardo.moreno138@mail.com,Divorced,False,Low,28324,Street food
+cli_139_99,Miguel,Romero,Spain,Male,41,miguel.romero139@gmail.com,Married,True,Middle,32439,Home cook
+cli_140_99,Luis,Serrano,Peru,Male,43,luis.serrano140@gmail.com,Single,True,Middle,31212,Street food
+cli_141_99,Raúl,López,Mexico,Male,63,raul.lopez141@outlook.com,Single,True,Low,16122,Home cook
+cli_142_99,Pablo,Suárez,Spain,Male,42,pablo.suarez142@gmail.com,Divorced,True,Low,28160,Fast food
+cli_143_99,Fernando,Ramírez,Mexico,Male,28,fernando.ramirez143@gmail.com,Single,True,Low,16075,Home cook
+cli_144_99,Andrea,Romero,Spain,Female,47,andrea.romero144@gmail.com,Single,True,Low,22227,Fast food
+cli_145_99,Patricia,Martínez,Mexico,Female,46,patricia.martinez145@gmail.com,Married,True,Middle,25000,Anything
+cli_146_99,Alberto,Ramos,Colombia,Male,34,alberto.ramos146@example.com,Single,False,Middle,39810,Home cook
+cli_147_99,Sara,Rodríguez,Spain,Female,48,sara.rodriguez147@example.com,Married,True,Middle,25000,Home cook
+cli_148_99,Carlos,Delgado,Colombia,Male,28,carlos.delgado148@outlook.com,Single,True,Middle,37302,Fast food
+cli_149_99,Isabel,Alonso,Mexico,Female,54,isabel.alonso149@mail.com,Married,True,Middle,48872,Street food
+cli_150_99,Lucía,Torres,Spain,Female,46,lucia.torres150@example.com,Divorced,True,Middle,71033,Fast food
+cli_151_99,Raúl,Castro,Mexico,Male,23,raul.castro151@outlook.com,Married,True,Middle,43040,Anything
+cli_152_99,Luis,Hernández,Argentina,Male,23,luis.hernandez152@example.com,Married,False,Middle,57442,Anything
+cli_153_99,Miguel,Silva,Peru,Male,27,miguel.silva153@example.com,Divorced,False,Middle,25000,Home cook
+cli_154_99,Pedro,Sánchez,Spain,Male,27,pedro.sanchez154@example.com,Married,True,Middle,37839,Street food
+cli_155_99,Luis,Herrera,Spain,Male,78,luis.herrera155@example.com,Divorced,True,Middle,27813,Home cook
+cli_156_99,Pablo,Reyes,Italy,Male,44,pablo.reyes156@gmail.com,Married,True,High,167185,Home cook
+cli_157_99,Lucía,Gómez,Spain,Female,48,lucia.gomez157@gmail.com,Married,True,High,292363,Street food
+cli_158_99,Juan,Delgado,Portugal,Male,42,juan.delgado158@outlook.com,Single,False,Low,23035,Street food
+cli_159_99,Jorge,Silva,Spain,Male,82,jorge.silva159@gmail.com,Single,False,Middle,69565,Street food
+cli_160_99,Jorge,Vázquez,Spain,Male,26,jorge.vazquez160@gmail.com,Widowed,True,Middle,57076,Anything
+cli_161_99,Pablo,Castro,Portugal,Male,46,pablo.castro161@gmail.com,Married,True,Middle,48999,Home cook
+cli_162_99,Carmen,Gil,Spain,Female,32,carmen.gil162@example.com,Married,True,Low,14190,Street food
+cli_163_99,Sofía,Rojas,Spain,Female,48,sofia.rojas163@gmail.com,Married,True,Low,26852,Fast food
+cli_164_99,Alberto,Silva,Spain,Male,43,alberto.silva164@mail.com,Married,True,Middle,66345,Street food
+cli_165_99,Sofía,Ramírez,France,Female,35,sofia.ramirez165@example.com,Married,True,Middle,61026,Home cook
+cli_166_99,Patricia,Reyes,Argentina,Female,47,patricia.reyes166@example.com,Married,False,High,97348,Street food
+cli_167_99,Andrés,Reyes,Spain,Male,68,andres.reyes167@example.com,Married,False,Low,18485,Anything
+cli_168_99,Daniela,Domínguez,Peru,Female,62,daniela.dominguez168@example.com,Divorced,True,Low,19470,Anything
+cli_169_99,Camila,Torres,Spain,Female,31,camila.torres169@example.com,Married,False,Middle,42146,Street food
+cli_170_99,Lucía,Vázquez,USA,Female,42,lucia.vazquez170@example.com,Married,True,Middle,58290,Fast food
+cli_171_99,Diego,Díaz,Spain,Male,48,diego.diaz171@example.com,Single,True,High,80000,Home cook
+cli_172_99,Fernando,Navarro,USA,Male,38,fernando.navarro172@mail.com,Married,False,Low,11212,Street food
+cli_173_99,Andrés,Gómez,Argentina,Male,56,andres.gomez173@example.com,Married,True,Middle,65179,Fast food
+cli_174_99,Juan,Domínguez,Spain,Male,36,juan.dominguez174@example.com,Single,True,Low,14979,Home cook
+cli_175_99,Patricia,Silva,Colombia,Female,42,patricia.silva175@gmail.com,Married,False,Middle,61557,Anything
+cli_176_99,Isabel,Serrano,Spain,Female,21,isabel.serrano176@gmail.com,Married,False,Middle,41578,Street food
+cli_177_99,Jorge,Molina,Spain,Male,21,jorge.molina177@example.com,Divorced,False,High,152691,Home cook
+cli_178_99,Ricardo,Martín,Mexico,Male,26,ricardo.martin178@example.com,Single,True,Middle,52422,Fast food
+cli_179_99,Camila,Fernández,Spain,Female,48,camila.fernandez179@gmail.com,Married,True,Middle,53890,Home cook
+cli_180_99,Patricia,Martínez,Spain,Female,23,patricia.martinez180@example.com,Single,False,Low,18836,Anything
+cli_181_99,Marta,Navarro,USA,Female,28,marta.navarro181@mail.com,Single,False,High,87126,Home cook
+cli_182_99,Patricia,Sánchez,Mexico,Female,33,patricia.sanchez182@example.com,Single,False,Middle,49440,Street food
+cli_183_99,José,Cruz,Spain,Male,34,jose.cruz183@example.com,Married,True,High,85051,Home cook
+cli_184_99,Carlos,Molina,Argentina,Male,34,carlos.molina184@example.com,Single,True,Middle,58491,Home cook
+cli_185_99,Diego,Vega,Colombia,Male,30,diego.vega185@example.com,Single,False,Low,18452,Street food
+cli_186_99,Miguel,Navarro,Colombia,Male,32,miguel.navarro186@outlook.com,Single,False,Low,10584,Home cook
+cli_187_99,Carlos,López,Peru,Male,39,carlos.lopez187@mail.com,Single,True,Low,24573,Fast food
+cli_188_99,José,Hernández,Spain,Male,37,jose.hernandez188@outlook.com,Married,False,Low,25199,Street food
+cli_189_99,Alberto,García,Colombia,Male,43,alberto.garcia189@gmail.com,Single,False,Middle,45983,Fast food
+cli_190_99,Daniela,Vega,Argentina,Female,28,daniela.vega190@example.com,Divorced,False,Middle,55865,Street food
+cli_191_99,Patricia,Delgado,Spain,Female,39,patricia.delgado191@gmail.com,Married,False,Middle,53895,Home cook
+cli_192_99,Jorge,Navarro,Colombia,Male,58,jorge.navarro192@example.com,Single,False,Low,25715,Street food
+cli_193_99,Marta,Rojas,Peru,Female,81,marta.rojas193@example.com,Married,False,Low,12152,Anything
+cli_194_99,Daniela,Flores,Colombia,Female,36,daniela.flores194@gmail.com,Married,False,Low,29986,Home cook
+cli_195_99,Pedro,Vega,Spain,Male,36,pedro.vega195@gmail.com,Married,False,Low,26437,Home cook
+cli_196_99,Claudia,García,Peru,Female,22,claudia.garcia196@gmail.com,Single,True,High,80000,Home cook
+cli_197_99,Alberto,Flores,Colombia,Male,31,alberto.flores197@mail.com,Married,True,Middle,26956,Anything
+cli_198_99,Alberto,Ruiz,Italy,Male,67,alberto.ruiz198@example.com,Married,False,Middle,67330,Fast food
+cli_199_99,Laura,Reyes,USA,Female,59,laura.reyes199@gmail.com,Divorced,True,Middle,39399,Fast food
+cli_200_99,Lucía,Romero,Italy,Female,39,lucia.romero200@outlook.com,Widowed,True,Low,35000,Home cook
